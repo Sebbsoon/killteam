@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Killteam Cheatsheet",
+    "slug": "killteam",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/Killteam_CheatSheet_icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/Killteam_CheatSheet_splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/Killteam_CheatSheet_icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.anonymous.killteam"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "87ec8224-1f21-4707-974e-3b94a8765ce7"
+      }
+    },
+    "plugins": [
+      "react-native-edge-to-edge"
+    ]
+  }
+}
